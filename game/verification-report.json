@@ -1,0 +1,1345 @@
+{
+  "browser": "Chromium / Playwright headless",
+  "viewports": [
+    {
+      "width": 360,
+      "height": 800,
+      "canvas": [
+        864,
+        1920
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "canvas": [
+        887,
+        1920
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "choice": 1,
+      "result": {
+        "seed": 5305,
+        "place": 2,
+        "time": 21.355914342840265,
+        "gap": 0.13620203881992055,
+        "events": [
+          {
+            "time": 3.583574528565196,
+            "type": "pickup",
+            "racer": "gold",
+            "row": 0,
+            "choice": 1,
+            "prize": "shield",
+            "outcome": "selected"
+          },
+          {
+            "time": 3.7177589618064566,
+            "type": "pickup",
+            "racer": "mint",
+            "row": 0,
+            "choice": 3,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 3.850119793218277,
+            "type": "pickup",
+            "racer": "rose",
+            "row": 0,
+            "choice": 1,
+            "prize": "turbo",
+            "outcome": "selected"
+          },
+          {
+            "time": 4.016666666666658,
+            "type": "shield",
+            "racer": "gold",
+            "row": 0,
+            "prize": "shield",
+            "outcome": "active"
+          },
+          {
+            "time": 4.016666666666658,
+            "type": "magnet",
+            "racer": "mint",
+            "row": 0,
+            "prize": "magnet",
+            "target": "gold",
+            "outcome": "locked lane 1; warning"
+          },
+          {
+            "time": 4.016666666666658,
+            "type": "turbo",
+            "racer": "rose",
+            "row": 0,
+            "prize": "turbo",
+            "outcome": "active"
+          },
+          {
+            "time": 4.0506666666666575,
+            "type": "pickup",
+            "racer": "lilac",
+            "row": 0,
+            "choice": 2,
+            "prize": "shield",
+            "outcome": "selected"
+          },
+          {
+            "time": 4.184425628473122,
+            "type": "pickup",
+            "racer": "sky",
+            "row": 0,
+            "choice": 3,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 4.516666666666656,
+            "type": "shield",
+            "racer": "lilac",
+            "row": 0,
+            "prize": "shield",
+            "outcome": "active"
+          },
+          {
+            "time": 4.516666666666656,
+            "type": "fallback",
+            "racer": "sky",
+            "row": 0,
+            "prize": "magnet",
+            "target": "lilac",
+            "outcome": "blue thrust: no safe van maneuver"
+          },
+          {
+            "time": 6.983333333333314,
+            "type": "magnet",
+            "racer": "gold",
+            "row": 0,
+            "target": "gold",
+            "outcome": "evaded; maneuver exhausted"
+          },
+          {
+            "time": 7.033333333333314,
+            "type": "shield",
+            "racer": "gold",
+            "outcome": "unused energy: 0.8 s thrust"
+          },
+          {
+            "time": 7.533333333333312,
+            "type": "shield",
+            "racer": "lilac",
+            "outcome": "unused energy: 0.8 s thrust"
+          },
+          {
+            "time": 9.496143497463892,
+            "type": "pickup",
+            "racer": "rose",
+            "row": 1,
+            "choice": 1,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 9.494728766783949,
+            "type": "pickup",
+            "racer": "gold",
+            "row": 1,
+            "choice": 3,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 9.800956358937153,
+            "type": "pickup",
+            "racer": "mint",
+            "row": 1,
+            "choice": 3,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 10.000000000000076,
+            "type": "fallback",
+            "racer": "gold",
+            "row": 1,
+            "prize": "magnet",
+            "target": "rose",
+            "outcome": "blue thrust: no safe van maneuver"
+          },
+          {
+            "time": 10.000000000000076,
+            "type": "fallback",
+            "racer": "rose",
+            "row": 1,
+            "prize": "magnet",
+            "target": "gold",
+            "outcome": "blue thrust: no safe van maneuver"
+          },
+          {
+            "time": 10.000000000000076,
+            "type": "fallback",
+            "racer": "mint",
+            "row": 1,
+            "prize": "magnet",
+            "target": "rose",
+            "outcome": "blue thrust: no safe van maneuver"
+          },
+          {
+            "time": 10.004189949895915,
+            "type": "pickup",
+            "racer": "lilac",
+            "row": 1,
+            "choice": 3,
+            "prize": "turbo",
+            "outcome": "selected"
+          },
+          {
+            "time": 10.052366208783628,
+            "type": "pickup",
+            "racer": "sky",
+            "row": 1,
+            "choice": 1,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 10.500000000000101,
+            "type": "turbo",
+            "racer": "lilac",
+            "row": 1,
+            "prize": "turbo",
+            "outcome": "active"
+          },
+          {
+            "time": 10.500000000000101,
+            "type": "fallback",
+            "racer": "sky",
+            "row": 1,
+            "prize": "magnet",
+            "target": "lilac",
+            "outcome": "blue thrust: no safe van maneuver"
+          },
+          {
+            "time": 15.358613112886347,
+            "type": "pickup",
+            "racer": "gold",
+            "row": 2,
+            "choice": 1,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 15.440786848472344,
+            "type": "pickup",
+            "racer": "rose",
+            "row": 2,
+            "choice": 1,
+            "prize": "shield",
+            "outcome": "selected"
+          },
+          {
+            "time": 15.50000000000035,
+            "type": "fallback",
+            "racer": "gold",
+            "row": 2,
+            "prize": "magnet",
+            "target": "rose",
+            "outcome": "blue thrust: no safe van maneuver"
+          },
+          {
+            "time": 15.50000000000035,
+            "type": "shield",
+            "racer": "rose",
+            "row": 2,
+            "prize": "shield",
+            "outcome": "active"
+          },
+          {
+            "time": 15.596903619211695,
+            "type": "pickup",
+            "racer": "mint",
+            "row": 2,
+            "choice": 3,
+            "prize": "shield",
+            "outcome": "selected"
+          },
+          {
+            "time": 15.748550341835864,
+            "type": "pickup",
+            "racer": "lilac",
+            "row": 2,
+            "choice": 2,
+            "prize": "shield",
+            "outcome": "selected"
+          },
+          {
+            "time": 15.910486127476982,
+            "type": "pickup",
+            "racer": "sky",
+            "row": 2,
+            "choice": 3,
+            "prize": "turbo",
+            "outcome": "selected"
+          },
+          {
+            "time": 16.000000000000373,
+            "type": "shield",
+            "racer": "mint",
+            "row": 2,
+            "prize": "shield",
+            "outcome": "active"
+          },
+          {
+            "time": 16.000000000000373,
+            "type": "shield",
+            "racer": "lilac",
+            "row": 2,
+            "prize": "shield",
+            "outcome": "active"
+          },
+          {
+            "time": 16.000000000000373,
+            "type": "turbo",
+            "racer": "sky",
+            "row": 2,
+            "prize": "turbo",
+            "outcome": "active"
+          },
+          {
+            "time": 18.516666666666897,
+            "type": "shield",
+            "racer": "rose",
+            "outcome": "unused energy: 0.8 s thrust"
+          },
+          {
+            "time": 19.01666666666687,
+            "type": "shield",
+            "racer": "mint",
+            "outcome": "unused energy: 0.8 s thrust"
+          },
+          {
+            "time": 19.01666666666687,
+            "type": "shield",
+            "racer": "lilac",
+            "outcome": "unused energy: 0.8 s thrust"
+          },
+          {
+            "time": 21.219712304020344,
+            "type": "finish",
+            "racer": "gold",
+            "place": 1,
+            "outcome": "front axle crossed"
+          },
+          {
+            "time": 21.355914342840265,
+            "type": "finish",
+            "racer": "rose",
+            "place": 2,
+            "outcome": "front axle crossed"
+          }
+        ]
+      },
+      "events": [
+        {
+          "time": 3.583574528565196,
+          "type": "pickup",
+          "racer": "gold",
+          "row": 0,
+          "choice": 1,
+          "prize": "shield",
+          "outcome": "selected"
+        },
+        {
+          "time": 3.7177589618064566,
+          "type": "pickup",
+          "racer": "mint",
+          "row": 0,
+          "choice": 3,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 3.850119793218277,
+          "type": "pickup",
+          "racer": "rose",
+          "row": 0,
+          "choice": 1,
+          "prize": "turbo",
+          "outcome": "selected"
+        },
+        {
+          "time": 4.016666666666658,
+          "type": "shield",
+          "racer": "gold",
+          "row": 0,
+          "prize": "shield",
+          "outcome": "active"
+        },
+        {
+          "time": 4.016666666666658,
+          "type": "magnet",
+          "racer": "mint",
+          "row": 0,
+          "prize": "magnet",
+          "target": "gold",
+          "outcome": "locked lane 1; warning"
+        },
+        {
+          "time": 4.016666666666658,
+          "type": "turbo",
+          "racer": "rose",
+          "row": 0,
+          "prize": "turbo",
+          "outcome": "active"
+        },
+        {
+          "time": 4.0506666666666575,
+          "type": "pickup",
+          "racer": "lilac",
+          "row": 0,
+          "choice": 2,
+          "prize": "shield",
+          "outcome": "selected"
+        },
+        {
+          "time": 4.184425628473122,
+          "type": "pickup",
+          "racer": "sky",
+          "row": 0,
+          "choice": 3,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 4.516666666666656,
+          "type": "shield",
+          "racer": "lilac",
+          "row": 0,
+          "prize": "shield",
+          "outcome": "active"
+        },
+        {
+          "time": 4.516666666666656,
+          "type": "fallback",
+          "racer": "sky",
+          "row": 0,
+          "prize": "magnet",
+          "target": "lilac",
+          "outcome": "blue thrust: no safe van maneuver"
+        },
+        {
+          "time": 6.983333333333314,
+          "type": "magnet",
+          "racer": "gold",
+          "row": 0,
+          "target": "gold",
+          "outcome": "evaded; maneuver exhausted"
+        },
+        {
+          "time": 7.033333333333314,
+          "type": "shield",
+          "racer": "gold",
+          "outcome": "unused energy: 0.8 s thrust"
+        },
+        {
+          "time": 7.533333333333312,
+          "type": "shield",
+          "racer": "lilac",
+          "outcome": "unused energy: 0.8 s thrust"
+        },
+        {
+          "time": 9.496143497463892,
+          "type": "pickup",
+          "racer": "rose",
+          "row": 1,
+          "choice": 1,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 9.494728766783949,
+          "type": "pickup",
+          "racer": "gold",
+          "row": 1,
+          "choice": 3,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 9.800956358937153,
+          "type": "pickup",
+          "racer": "mint",
+          "row": 1,
+          "choice": 3,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 10.000000000000076,
+          "type": "fallback",
+          "racer": "gold",
+          "row": 1,
+          "prize": "magnet",
+          "target": "rose",
+          "outcome": "blue thrust: no safe van maneuver"
+        },
+        {
+          "time": 10.000000000000076,
+          "type": "fallback",
+          "racer": "rose",
+          "row": 1,
+          "prize": "magnet",
+          "target": "gold",
+          "outcome": "blue thrust: no safe van maneuver"
+        },
+        {
+          "time": 10.000000000000076,
+          "type": "fallback",
+          "racer": "mint",
+          "row": 1,
+          "prize": "magnet",
+          "target": "rose",
+          "outcome": "blue thrust: no safe van maneuver"
+        },
+        {
+          "time": 10.004189949895915,
+          "type": "pickup",
+          "racer": "lilac",
+          "row": 1,
+          "choice": 3,
+          "prize": "turbo",
+          "outcome": "selected"
+        },
+        {
+          "time": 10.052366208783628,
+          "type": "pickup",
+          "racer": "sky",
+          "row": 1,
+          "choice": 1,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 10.500000000000101,
+          "type": "turbo",
+          "racer": "lilac",
+          "row": 1,
+          "prize": "turbo",
+          "outcome": "active"
+        },
+        {
+          "time": 10.500000000000101,
+          "type": "fallback",
+          "racer": "sky",
+          "row": 1,
+          "prize": "magnet",
+          "target": "lilac",
+          "outcome": "blue thrust: no safe van maneuver"
+        },
+        {
+          "time": 15.358613112886347,
+          "type": "pickup",
+          "racer": "gold",
+          "row": 2,
+          "choice": 1,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 15.440786848472344,
+          "type": "pickup",
+          "racer": "rose",
+          "row": 2,
+          "choice": 1,
+          "prize": "shield",
+          "outcome": "selected"
+        },
+        {
+          "time": 15.50000000000035,
+          "type": "fallback",
+          "racer": "gold",
+          "row": 2,
+          "prize": "magnet",
+          "target": "rose",
+          "outcome": "blue thrust: no safe van maneuver"
+        },
+        {
+          "time": 15.50000000000035,
+          "type": "shield",
+          "racer": "rose",
+          "row": 2,
+          "prize": "shield",
+          "outcome": "active"
+        },
+        {
+          "time": 15.596903619211695,
+          "type": "pickup",
+          "racer": "mint",
+          "row": 2,
+          "choice": 3,
+          "prize": "shield",
+          "outcome": "selected"
+        },
+        {
+          "time": 15.748550341835864,
+          "type": "pickup",
+          "racer": "lilac",
+          "row": 2,
+          "choice": 2,
+          "prize": "shield",
+          "outcome": "selected"
+        },
+        {
+          "time": 15.910486127476982,
+          "type": "pickup",
+          "racer": "sky",
+          "row": 2,
+          "choice": 3,
+          "prize": "turbo",
+          "outcome": "selected"
+        },
+        {
+          "time": 16.000000000000373,
+          "type": "shield",
+          "racer": "mint",
+          "row": 2,
+          "prize": "shield",
+          "outcome": "active"
+        },
+        {
+          "time": 16.000000000000373,
+          "type": "shield",
+          "racer": "lilac",
+          "row": 2,
+          "prize": "shield",
+          "outcome": "active"
+        },
+        {
+          "time": 16.000000000000373,
+          "type": "turbo",
+          "racer": "sky",
+          "row": 2,
+          "prize": "turbo",
+          "outcome": "active"
+        },
+        {
+          "time": 18.516666666666897,
+          "type": "shield",
+          "racer": "rose",
+          "outcome": "unused energy: 0.8 s thrust"
+        },
+        {
+          "time": 19.01666666666687,
+          "type": "shield",
+          "racer": "mint",
+          "outcome": "unused energy: 0.8 s thrust"
+        },
+        {
+          "time": 19.01666666666687,
+          "type": "shield",
+          "racer": "lilac",
+          "outcome": "unused energy: 0.8 s thrust"
+        },
+        {
+          "time": 21.219712304020344,
+          "type": "finish",
+          "racer": "gold",
+          "place": 1,
+          "outcome": "front axle crossed"
+        },
+        {
+          "time": 21.355914342840265,
+          "type": "finish",
+          "racer": "rose",
+          "place": 2,
+          "outcome": "front axle crossed"
+        }
+      ],
+      "assets": {
+        "bytes": 4005664,
+        "decodedBytes": 20252980,
+        "sprites": 34
+      }
+    },
+    {
+      "choice": 3,
+      "result": {
+        "seed": 5305,
+        "place": 3,
+        "time": 21.669657428192405,
+        "gap": 0.4499451241720607,
+        "events": [
+          {
+            "time": 3.583574528565196,
+            "type": "pickup",
+            "racer": "gold",
+            "row": 0,
+            "choice": 1,
+            "prize": "shield",
+            "outcome": "selected"
+          },
+          {
+            "time": 3.7177589618064566,
+            "type": "pickup",
+            "racer": "mint",
+            "row": 0,
+            "choice": 3,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 3.851213930866864,
+            "type": "pickup",
+            "racer": "rose",
+            "row": 0,
+            "choice": 3,
+            "prize": "shield",
+            "outcome": "selected"
+          },
+          {
+            "time": 4.016666666666658,
+            "type": "shield",
+            "racer": "gold",
+            "row": 0,
+            "prize": "shield",
+            "outcome": "active"
+          },
+          {
+            "time": 4.016666666666658,
+            "type": "magnet",
+            "racer": "mint",
+            "row": 0,
+            "prize": "magnet",
+            "target": "gold",
+            "outcome": "locked lane 1; warning"
+          },
+          {
+            "time": 4.016666666666658,
+            "type": "shield",
+            "racer": "rose",
+            "row": 0,
+            "prize": "shield",
+            "outcome": "active"
+          },
+          {
+            "time": 4.0506666666666575,
+            "type": "pickup",
+            "racer": "lilac",
+            "row": 0,
+            "choice": 2,
+            "prize": "shield",
+            "outcome": "selected"
+          },
+          {
+            "time": 4.184425628473122,
+            "type": "pickup",
+            "racer": "sky",
+            "row": 0,
+            "choice": 3,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 4.516666666666656,
+            "type": "shield",
+            "racer": "lilac",
+            "row": 0,
+            "prize": "shield",
+            "outcome": "active"
+          },
+          {
+            "time": 4.516666666666656,
+            "type": "fallback",
+            "racer": "sky",
+            "row": 0,
+            "prize": "magnet",
+            "target": "lilac",
+            "outcome": "blue thrust: no safe van maneuver"
+          },
+          {
+            "time": 6.983333333333314,
+            "type": "magnet",
+            "racer": "gold",
+            "row": 0,
+            "target": "gold",
+            "outcome": "evaded; maneuver exhausted"
+          },
+          {
+            "time": 7.033333333333314,
+            "type": "shield",
+            "racer": "rose",
+            "outcome": "unused energy: 0.8 s thrust"
+          },
+          {
+            "time": 7.033333333333314,
+            "type": "shield",
+            "racer": "gold",
+            "outcome": "unused energy: 0.8 s thrust"
+          },
+          {
+            "time": 7.533333333333312,
+            "type": "shield",
+            "racer": "lilac",
+            "outcome": "unused energy: 0.8 s thrust"
+          },
+          {
+            "time": 9.494728766783949,
+            "type": "pickup",
+            "racer": "gold",
+            "row": 1,
+            "choice": 3,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 9.800956358937153,
+            "type": "pickup",
+            "racer": "mint",
+            "row": 1,
+            "choice": 3,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 9.891885368088905,
+            "type": "pickup",
+            "racer": "rose",
+            "row": 1,
+            "choice": 3,
+            "prize": "shield",
+            "outcome": "selected"
+          },
+          {
+            "time": 10.000000000000076,
+            "type": "fallback",
+            "racer": "gold",
+            "row": 1,
+            "prize": "magnet",
+            "target": "mint",
+            "outcome": "blue thrust: no safe van maneuver"
+          },
+          {
+            "time": 10.000000000000076,
+            "type": "fallback",
+            "racer": "mint",
+            "row": 1,
+            "prize": "magnet",
+            "target": "gold",
+            "outcome": "blue thrust: no safe van maneuver"
+          },
+          {
+            "time": 10.000000000000076,
+            "type": "shield",
+            "racer": "rose",
+            "row": 1,
+            "prize": "shield",
+            "outcome": "active"
+          },
+          {
+            "time": 10.000809347108907,
+            "type": "pickup",
+            "racer": "lilac",
+            "row": 1,
+            "choice": 3,
+            "prize": "turbo",
+            "outcome": "selected"
+          },
+          {
+            "time": 10.052366208783628,
+            "type": "pickup",
+            "racer": "sky",
+            "row": 1,
+            "choice": 1,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 10.500000000000101,
+            "type": "turbo",
+            "racer": "lilac",
+            "row": 1,
+            "prize": "turbo",
+            "outcome": "active"
+          },
+          {
+            "time": 10.500000000000101,
+            "type": "fallback",
+            "racer": "sky",
+            "row": 1,
+            "prize": "magnet",
+            "target": "lilac",
+            "outcome": "blue thrust: no safe van maneuver"
+          },
+          {
+            "time": 13.016666666666893,
+            "type": "shield",
+            "racer": "rose",
+            "outcome": "unused energy: 0.8 s thrust"
+          },
+          {
+            "time": 15.358613112886347,
+            "type": "pickup",
+            "racer": "gold",
+            "row": 2,
+            "choice": 1,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 15.50000000000035,
+            "type": "fallback",
+            "racer": "gold",
+            "row": 2,
+            "prize": "magnet",
+            "target": "mint",
+            "outcome": "blue thrust: no safe van maneuver"
+          },
+          {
+            "time": 15.596903619211695,
+            "type": "pickup",
+            "racer": "mint",
+            "row": 2,
+            "choice": 3,
+            "prize": "shield",
+            "outcome": "selected"
+          },
+          {
+            "time": 15.723229372560413,
+            "type": "pickup",
+            "racer": "rose",
+            "row": 2,
+            "choice": 3,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 15.944442844969386,
+            "type": "pickup",
+            "racer": "sky",
+            "row": 2,
+            "choice": 2,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 15.954725583567543,
+            "type": "pickup",
+            "racer": "lilac",
+            "row": 2,
+            "choice": 3,
+            "prize": "magnet",
+            "outcome": "selected"
+          },
+          {
+            "time": 16.000000000000373,
+            "type": "shield",
+            "racer": "mint",
+            "row": 2,
+            "prize": "shield",
+            "outcome": "active"
+          },
+          {
+            "time": 16.000000000000373,
+            "type": "fallback",
+            "racer": "rose",
+            "row": 2,
+            "prize": "magnet",
+            "target": "mint",
+            "outcome": "blue thrust: no safe van maneuver"
+          },
+          {
+            "time": 16.000000000000373,
+            "type": "fallback",
+            "racer": "sky",
+            "row": 2,
+            "prize": "magnet",
+            "target": "rose",
+            "outcome": "blue thrust: no safe van maneuver"
+          },
+          {
+            "time": 16.000000000000373,
+            "type": "fallback",
+            "racer": "lilac",
+            "row": 2,
+            "prize": "magnet",
+            "target": "sky",
+            "outcome": "blue thrust: no safe van maneuver"
+          },
+          {
+            "time": 19.01666666666687,
+            "type": "shield",
+            "racer": "mint",
+            "outcome": "unused energy: 0.8 s thrust"
+          },
+          {
+            "time": 21.219712304020344,
+            "type": "finish",
+            "racer": "gold",
+            "place": 1,
+            "outcome": "front axle crossed"
+          },
+          {
+            "time": 21.51180454766987,
+            "type": "finish",
+            "racer": "mint",
+            "place": 2,
+            "outcome": "front axle crossed"
+          },
+          {
+            "time": 21.669657428192405,
+            "type": "finish",
+            "racer": "rose",
+            "place": 3,
+            "outcome": "front axle crossed"
+          }
+        ]
+      },
+      "events": [
+        {
+          "time": 3.583574528565196,
+          "type": "pickup",
+          "racer": "gold",
+          "row": 0,
+          "choice": 1,
+          "prize": "shield",
+          "outcome": "selected"
+        },
+        {
+          "time": 3.7177589618064566,
+          "type": "pickup",
+          "racer": "mint",
+          "row": 0,
+          "choice": 3,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 3.851213930866864,
+          "type": "pickup",
+          "racer": "rose",
+          "row": 0,
+          "choice": 3,
+          "prize": "shield",
+          "outcome": "selected"
+        },
+        {
+          "time": 4.016666666666658,
+          "type": "shield",
+          "racer": "gold",
+          "row": 0,
+          "prize": "shield",
+          "outcome": "active"
+        },
+        {
+          "time": 4.016666666666658,
+          "type": "magnet",
+          "racer": "mint",
+          "row": 0,
+          "prize": "magnet",
+          "target": "gold",
+          "outcome": "locked lane 1; warning"
+        },
+        {
+          "time": 4.016666666666658,
+          "type": "shield",
+          "racer": "rose",
+          "row": 0,
+          "prize": "shield",
+          "outcome": "active"
+        },
+        {
+          "time": 4.0506666666666575,
+          "type": "pickup",
+          "racer": "lilac",
+          "row": 0,
+          "choice": 2,
+          "prize": "shield",
+          "outcome": "selected"
+        },
+        {
+          "time": 4.184425628473122,
+          "type": "pickup",
+          "racer": "sky",
+          "row": 0,
+          "choice": 3,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 4.516666666666656,
+          "type": "shield",
+          "racer": "lilac",
+          "row": 0,
+          "prize": "shield",
+          "outcome": "active"
+        },
+        {
+          "time": 4.516666666666656,
+          "type": "fallback",
+          "racer": "sky",
+          "row": 0,
+          "prize": "magnet",
+          "target": "lilac",
+          "outcome": "blue thrust: no safe van maneuver"
+        },
+        {
+          "time": 6.983333333333314,
+          "type": "magnet",
+          "racer": "gold",
+          "row": 0,
+          "target": "gold",
+          "outcome": "evaded; maneuver exhausted"
+        },
+        {
+          "time": 7.033333333333314,
+          "type": "shield",
+          "racer": "rose",
+          "outcome": "unused energy: 0.8 s thrust"
+        },
+        {
+          "time": 7.033333333333314,
+          "type": "shield",
+          "racer": "gold",
+          "outcome": "unused energy: 0.8 s thrust"
+        },
+        {
+          "time": 7.533333333333312,
+          "type": "shield",
+          "racer": "lilac",
+          "outcome": "unused energy: 0.8 s thrust"
+        },
+        {
+          "time": 9.494728766783949,
+          "type": "pickup",
+          "racer": "gold",
+          "row": 1,
+          "choice": 3,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 9.800956358937153,
+          "type": "pickup",
+          "racer": "mint",
+          "row": 1,
+          "choice": 3,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 9.891885368088905,
+          "type": "pickup",
+          "racer": "rose",
+          "row": 1,
+          "choice": 3,
+          "prize": "shield",
+          "outcome": "selected"
+        },
+        {
+          "time": 10.000000000000076,
+          "type": "fallback",
+          "racer": "gold",
+          "row": 1,
+          "prize": "magnet",
+          "target": "mint",
+          "outcome": "blue thrust: no safe van maneuver"
+        },
+        {
+          "time": 10.000000000000076,
+          "type": "fallback",
+          "racer": "mint",
+          "row": 1,
+          "prize": "magnet",
+          "target": "gold",
+          "outcome": "blue thrust: no safe van maneuver"
+        },
+        {
+          "time": 10.000000000000076,
+          "type": "shield",
+          "racer": "rose",
+          "row": 1,
+          "prize": "shield",
+          "outcome": "active"
+        },
+        {
+          "time": 10.000809347108907,
+          "type": "pickup",
+          "racer": "lilac",
+          "row": 1,
+          "choice": 3,
+          "prize": "turbo",
+          "outcome": "selected"
+        },
+        {
+          "time": 10.052366208783628,
+          "type": "pickup",
+          "racer": "sky",
+          "row": 1,
+          "choice": 1,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 10.500000000000101,
+          "type": "turbo",
+          "racer": "lilac",
+          "row": 1,
+          "prize": "turbo",
+          "outcome": "active"
+        },
+        {
+          "time": 10.500000000000101,
+          "type": "fallback",
+          "racer": "sky",
+          "row": 1,
+          "prize": "magnet",
+          "target": "lilac",
+          "outcome": "blue thrust: no safe van maneuver"
+        },
+        {
+          "time": 13.016666666666893,
+          "type": "shield",
+          "racer": "rose",
+          "outcome": "unused energy: 0.8 s thrust"
+        },
+        {
+          "time": 15.358613112886347,
+          "type": "pickup",
+          "racer": "gold",
+          "row": 2,
+          "choice": 1,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 15.50000000000035,
+          "type": "fallback",
+          "racer": "gold",
+          "row": 2,
+          "prize": "magnet",
+          "target": "mint",
+          "outcome": "blue thrust: no safe van maneuver"
+        },
+        {
+          "time": 15.596903619211695,
+          "type": "pickup",
+          "racer": "mint",
+          "row": 2,
+          "choice": 3,
+          "prize": "shield",
+          "outcome": "selected"
+        },
+        {
+          "time": 15.723229372560413,
+          "type": "pickup",
+          "racer": "rose",
+          "row": 2,
+          "choice": 3,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 15.944442844969386,
+          "type": "pickup",
+          "racer": "sky",
+          "row": 2,
+          "choice": 2,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 15.954725583567543,
+          "type": "pickup",
+          "racer": "lilac",
+          "row": 2,
+          "choice": 3,
+          "prize": "magnet",
+          "outcome": "selected"
+        },
+        {
+          "time": 16.000000000000373,
+          "type": "shield",
+          "racer": "mint",
+          "row": 2,
+          "prize": "shield",
+          "outcome": "active"
+        },
+        {
+          "time": 16.000000000000373,
+          "type": "fallback",
+          "racer": "rose",
+          "row": 2,
+          "prize": "magnet",
+          "target": "mint",
+          "outcome": "blue thrust: no safe van maneuver"
+        },
+        {
+          "time": 16.000000000000373,
+          "type": "fallback",
+          "racer": "sky",
+          "row": 2,
+          "prize": "magnet",
+          "target": "rose",
+          "outcome": "blue thrust: no safe van maneuver"
+        },
+        {
+          "time": 16.000000000000373,
+          "type": "fallback",
+          "racer": "lilac",
+          "row": 2,
+          "prize": "magnet",
+          "target": "sky",
+          "outcome": "blue thrust: no safe van maneuver"
+        },
+        {
+          "time": 19.01666666666687,
+          "type": "shield",
+          "racer": "mint",
+          "outcome": "unused energy: 0.8 s thrust"
+        },
+        {
+          "time": 21.219712304020344,
+          "type": "finish",
+          "racer": "gold",
+          "place": 1,
+          "outcome": "front axle crossed"
+        },
+        {
+          "time": 21.51180454766987,
+          "type": "finish",
+          "racer": "mint",
+          "place": 2,
+          "outcome": "front axle crossed"
+        },
+        {
+          "time": 21.669657428192405,
+          "type": "finish",
+          "racer": "rose",
+          "place": 3,
+          "outcome": "front axle crossed"
+        }
+      ],
+      "assets": {
+        "bytes": 4005664,
+        "decodedBytes": 20252980,
+        "sprites": 34
+      }
+    }
+  ],
+  "errors": [],
+  "notFound": [],
+  "input": {
+    "dragStartX": 0,
+    "after72px": 2.247377748729514,
+    "afterRelease": 2.251951032717692,
+    "beforeSecond": 2.4805555555555556,
+    "afterSecond": 2.4805555555555556,
+    "afterCancel": 3.035416666666667,
+    "afterNewTouch": 2.4805555555555556,
+    "afterEdgeReverse": 0.9979166666666668
+  }
+}

@@ -1,0 +1,13 @@
+game/node_modules/
+game/verification-shots/
+game/.game-build-files.json
+**/__pycache__/
+*.pyc
+*.zip
+
+# Large local art delivery is not needed for the browser test deployment.
+/art/
+/assets/
+/masters/
+/proof/
+/source/
