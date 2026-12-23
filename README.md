@@ -4,7 +4,9 @@
 
 ## Открыть на телефоне
 
-Игра опубликована из каталога `docs` через GitHub Pages. Адрес Pages указан в разделе **Deployments** репозитория.
+**[Открыть BlogPO Racing v5 в браузере](https://baldcactus23.github.io/blogpo-racing-v5/)**
+
+Игра опубликована из каталога `docs` через GitHub Pages и работает без установки.
 
 ## Локальный запуск
 
